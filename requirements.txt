@@ -1,0 +1,2 @@
+# Wildlands adventure game — standard library only, no third-party dependencies.
+# Python 3.9+ compatible.
