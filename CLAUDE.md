@@ -1,3 +1,5 @@
+@AGENTS.md
+
 # Claude Collaboration Guide (MVP Phase)
 
 ## Purpose
